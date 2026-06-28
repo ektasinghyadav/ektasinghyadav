@@ -43,7 +43,7 @@ Personal finance assistant that categorizes expenses using LLM-based intent clas
 
 ### Currently
 
-🟢 Open to SDE / web dev internships · Final year MCA starting August 2026
+🟢 Open to SDE / Web Dev Internships · MCA (2025-2027)
 
 ---
 
